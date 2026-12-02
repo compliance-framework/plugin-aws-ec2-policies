@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/compliance-framework/plugin-aws-ec2-policies/compare/v0.4.1...v0.4.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.22.0 ([#20](https://github.com/compliance-framework/plugin-aws-ec2-policies/issues/20)) ([52f5b0f](https://github.com/compliance-framework/plugin-aws-ec2-policies/commit/52f5b0fbab76683ca04e831b1fe00216f2609bef))
+
 ## [0.4.1](https://github.com/compliance-framework/plugin-aws-ec2-policies/compare/v0.4.0...v0.4.1) (2026-10-28)
 
 
